@@ -12950,12 +12950,12 @@
       ],
       "licenseDeclared": "NOASSERTION",
       "copyrightText": "NOASSERTION",
-      "versionInfo": "0.19.1",
+      "versionInfo": "2.0.12",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/http-proxy-middleware%400.19.1"
+          "referenceLocator": "pkg:npm/http-proxy-middleware%402.0.12"
         }
       ],
       "supplier": "NOASSERTION"
