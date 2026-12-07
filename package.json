@@ -27,6 +27,7 @@
   },
   "homepage": "https://github.com/advanced-security/spdx-dependency-submission-action#readme",
   "overrides": {
+    "cross-spawn": "7.1.1",
     "undici": "6.28.0"
   },
   "dependencies": {
