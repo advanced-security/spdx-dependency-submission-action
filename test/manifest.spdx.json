@@ -14672,12 +14672,12 @@
       ],
       "licenseDeclared": "NOASSERTION",
       "copyrightText": "NOASSERTION",
-      "versionInfo": "6.1.0",
+      "versionInfo": "8.0.2",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/tar%406.1.0"
+          "referenceLocator": "pkg:npm/tar%408.0.2"
         }
       ],
       "supplier": "NOASSERTION"
