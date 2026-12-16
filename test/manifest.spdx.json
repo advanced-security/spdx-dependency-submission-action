@@ -33257,12 +33257,12 @@
       ],
       "licenseDeclared": "NOASSERTION",
       "copyrightText": "NOASSERTION",
-      "versionInfo": "5.1.0",
+      "versionInfo": "6.0.8",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/cross-spawn%405.1.0"
+          "referenceLocator": "pkg:npm/cross-spawn%406.0.8"
         }
       ],
       "supplier": "NOASSERTION"
