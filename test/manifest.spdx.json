@@ -12950,12 +12950,12 @@
       ],
       "licenseDeclared": "NOASSERTION",
       "copyrightText": "NOASSERTION",
-      "versionInfo": "0.19.1",
+      "versionInfo": "2.0.12",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/http-proxy-middleware%400.19.1"
+          "referenceLocator": "pkg:npm/http-proxy-middleware%402.0.12"
         }
       ],
       "supplier": "NOASSERTION"
@@ -42287,12 +42287,12 @@
       ],
       "licenseDeclared": "NOASSERTION",
       "copyrightText": "NOASSERTION",
-      "versionInfo": "6.0.5",
+      "versionInfo": "6.0.8",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/cross-spawn%406.0.5"
+          "referenceLocator": "pkg:npm/cross-spawn%406.0.8"
         }
       ],
       "supplier": "NOASSERTION"
