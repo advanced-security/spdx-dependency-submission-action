@@ -7616,12 +7616,12 @@
       ],
       "licenseDeclared": "NOASSERTION",
       "copyrightText": "NOASSERTION",
-      "versionInfo": "3.2.1",
+      "versionInfo": "6.6.13",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/engine.io%403.2.1"
+          "referenceLocator": "pkg:npm/engine.io%406.6.13"
         }
       ],
       "supplier": "NOASSERTION"
