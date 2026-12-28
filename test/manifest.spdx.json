@@ -21035,12 +21035,12 @@
       ],
       "licenseDeclared": "NOASSERTION",
       "copyrightText": "NOASSERTION",
-      "versionInfo": "1.7.0",
+      "versionInfo": "4.1.0",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/domutils%401.7.0"
+          "referenceLocator": "pkg:npm/domutils%404.1.0"
         }
       ],
       "supplier": "NOASSERTION"
@@ -26558,12 +26558,12 @@
       ],
       "licenseDeclared": "NOASSERTION",
       "copyrightText": "NOASSERTION",
-      "versionInfo": "1.5.1",
+      "versionInfo": "4.1.0",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/domutils%401.5.1"
+          "referenceLocator": "pkg:npm/domutils%404.1.0"
         }
       ],
       "supplier": "NOASSERTION"
