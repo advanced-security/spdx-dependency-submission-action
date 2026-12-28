@@ -32102,12 +32102,12 @@
       ],
       "licenseDeclared": "NOASSERTION",
       "copyrightText": "NOASSERTION",
-      "versionInfo": "7.0.3",
+      "versionInfo": "7.1.1",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/cross-spawn%407.0.3"
+          "referenceLocator": "pkg:npm/cross-spawn%407.1.1"
         }
       ],
       "supplier": "NOASSERTION"
@@ -50603,12 +50603,12 @@
       ],
       "licenseDeclared": "NOASSERTION",
       "copyrightText": "NOASSERTION",
-      "versionInfo": "7.0.1",
+      "versionInfo": "7.1.1",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/cross-spawn%407.0.1"
+          "referenceLocator": "pkg:npm/cross-spawn%407.1.1"
         }
       ],
       "supplier": "NOASSERTION"
